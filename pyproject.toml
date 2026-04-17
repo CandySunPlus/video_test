@@ -1,0 +1,16 @@
+[project]
+name = "videos"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ctc-forced-aligner>=1.0.2",
+    "faster-whisper>=1.2.1",
+    "librosa>=0.11.0",
+    "numpy>=2.4.4",
+    "soundfile>=0.13.1",
+    "torch>=2.11.0",
+    "torchaudio>=2.11.0",
+    "unidecode>=1.4.0",
+]
